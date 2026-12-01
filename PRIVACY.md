@@ -1,0 +1,45 @@
+# VOID Deals — Gizlilik Politikası
+
+**Son güncelleme: 1 Aralık 2026**
+
+VOID Deals, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
+
+## Kısaca
+**VOID Deals'in kendi sunucusu yoktur ve sizden toplanan hiçbir veri geliştiriciye ulaşmaz.** Eklenti yalnızca aşağıda listelenen mağaza sitelerinden fiyat ve tarih bilgisi çeker. Analiz, reklam veya takip aracı kullanmaz.
+
+## Tarayıcınızda saklananlar
+Yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local`) tutulur:
+- Ayarlarınız (bildirim tercihleri, kontrol aralığı, indirim eşiği, ülke);
+- Girdiyseniz Steam profil linkiniz ve buna karşılık gelen Steam ID;
+- İstek listenizdeki indirimli oyunların listesi, fiyatlar, Epic oyunları ve indirim takvimi (önbellek);
+- Hangi indirimler için bildirim gönderildiği (aynı bildirimi tekrarlamamak için).
+
+Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
+
+## Bağlanılan adresler
+| Adres | Ne için |
+| --- | --- |
+| store.steampowered.com, api.steampowered.com, steamcommunity.com | İstek listesi ve fiyatlar |
+| partner.steamgames.com | Resmi indirim takvimi |
+| *.steamstatic.com | Oyun görselleri |
+| store.epicgames.com, store-site-backend-static.ak.epicgames.com | Epic ücretsiz oyunlar |
+| cheapshark.com | Epic indirim listesi |
+
+## Steam oturumu
+Aynı tarayıcıda Steam'e giriş yaptıysanız, istek listenizi almak için Steam'e yapılan isteklerde tarayıcınız kendi Steam oturumunu kullanır. **Eklenti çerezlerinizi okumaz, kaydetmez ve Steam dışında hiçbir yere göndermez.** Şifrenizi asla istemez.
+
+## Üçüncü taraflar
+Steam (Valve), Epic Games ve CheapShark, eklentinin yaptığı istekleri kendi gizlilik politikalarına göre işler. VOID Deals bu şirketlerle bağlantılı değildir.
+
+## Çocuklar
+Eklenti çocuklardan bilerek kişisel veri toplamaz.
+
+## Değişiklikler
+Bu metin, ürün veya yasal gereklilikler değiştiğinde güncellenebilir. Güncel hali her zaman bu depodadır; en üstteki tarih değiştirilir.
+
+## İletişim ve haklarınız
+6698 sayılı KVKK ve (geçerli olduğu yerlerde) GDPR kapsamındaki haklarınız ve tüm sorularınız için:
+**Tunahan Asma (Hawking)**, Türkiye · [tuna.asma@outlook.com](mailto:tuna.asma@outlook.com) · [hawkingunion.space](https://hawkingunion.space)
+
+---
+© 2026 Tunahan Asma (Hawking) — VOID™. Tüm hakları saklıdır.
