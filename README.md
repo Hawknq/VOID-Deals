@@ -1,0 +1,134 @@
+<p align="center">
+  <img src="images/banner.png" alt="VOID Deals" width="100%">
+</p>
+
+<p align="center">
+  <b>Steam ve Epic indirim takipçisi</b> · Chrome / Brave / Opera eklentisi<br>
+  İstek listesi bildirimleri, büyük Steam indirimlerine geri sayım, Epic'in ücretsiz oyunları.
+</p>
+
+<p align="center">
+  <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.3.0-f33b46?style=for-the-badge">
+  <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
+  <img alt="Hesap" src="https://img.shields.io/badge/hesap_gerekmez-0b0f16?style=for-the-badge">
+  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="VOID-Deals.zip"><b>⬇ Eklentiyi indir (VOID-Deals.zip)</b></a>
+</p>
+
+---
+
+## Ekran görüntüleri
+
+| İndirimde | Epic | Takvim | Ayarlar |
+| :---: | :---: | :---: | :---: |
+| <img src="images/01-indirimler.png" width="200"> | <img src="images/02-epic.png" width="200"> | <img src="images/03-takvim.png" width="200"> | <img src="images/04-ayarlar.png" width="200"> |
+
+> Ekran görüntülerindeki oyunlar, fiyatlar ve tarihler örnek veridir; görseller temsilidir.
+
+## Özellikler
+
+### 🔔 Steam istek listesi
+- İstek listendeki bir oyun **indirime girince** ya da **indirimi artınca** görselli bildirim gelir. Tıklayınca mağaza sayfası açılır.
+- İndirimdeki oyunlar tek listede: eski/yeni fiyat, indirim oranı ve **bitişe kalan süre**. Bitmesine 24 saatten az kalanlar kırmızı görünür.
+- Arama ve sıralama: en yüksek indirim, en yakın bitiş, isim.
+- Steam'e aynı tarayıcıda giriş yaptıysan hiçbir şey girmene gerek yok. Giriş yapmadıysan profil linkin yeterli.
+
+### ⏳ Büyük indirim geri sayımı
+- Popup'ın üstünde sıradaki büyük Steam indiriminin adı ve **gün / saat / dakika / saniye** geri sayımı.
+- İndirim başlamışsa bitişe kalan süre ve ne kadarının geçtiğini gösteren ilerleme çubuğu.
+- Kalkış panosu tarzı canlı saat ve tarih.
+
+### 📅 Takvim
+- Tarihler Steamworks'ün resmi etkinlik sayfasından **12 saatte bir otomatik** çekilir. Sayfaya ulaşılamazsa yerleşik liste kullanılır.
+- Büyük indirimler ve istersen tema festivalleri.
+- Hatırlatmalar: başlamadan 1 gün önce (ayarlanabilir), başladığı an ve son gün.
+- Saatler kendi saat diliminde gösterilir. Steam etkinlikleri Pasifik saatiyle 10:00'da başlar: Türkiye'de kışın 21:00, yazın 20:00.
+
+### 🎁 Epic Games
+- **Şimdi ücretsiz:** Haftalık ücretsiz oyunlar. **AL** ile mağaza sayfası açılır.
+- **Yakında:** Sıradaki ücretsiz oyun ve ne zaman başlayacağı.
+- **Epic indirimleri:** Oran filtresi, arama ve sıralama ile indirim listesi.
+- Bildirim: yeni ücretsiz oyun ve seçtiğin oranın (varsayılan %75) üstündeki **yeni** indirimler. İlk kurulumda mevcut indirimler için bildirim gelmez.
+- Hesap ya da istek listesi gerekmez.
+
+## Kurulum
+
+> ⚠️ Eklenti, seçtiğin klasörden çalışır. Klasörü silersen, taşırsan ya da adını değiştirirsen eklenti çalışmaz. **İndirilenler** yerine kalıcı bir yer seç (ör. `Belgeler\VOID-Deals`).
+
+1. [VOID-Deals.zip](VOID-Deals.zip) dosyasını indir ve kalıcı bir klasöre çıkar.
+2. Adres çubuğuna yaz:
+   - Chrome: `chrome://extensions`
+   - Brave: `brave://extensions`
+   - Opera: `opera://extensions`
+3. Sağ üstten **Geliştirici modu**nu aç.
+4. **Paketlenmemiş öğe yükle** → içinde `manifest.json` olan **VOID-Deals** klasörünü seç.
+5. Yapboz simgesinden **VOID Deals**'i araç çubuğuna sabitle.
+
+**Güncelleme:** Klasörün içindeki dosyaları yenileriyle değiştir, uzantılar sayfasında ↻ simgesine bas. Tarayıcı yeni bir izin isterse onayla.
+
+> Eski adıyla **VOID Steam Alarm** kuruluysa önce onu uzantılar sayfasından kaldır.
+
+## İzinler ve gizlilik
+
+Eklenti yalnızca aşağıdaki adreslerle konuşur. Ayarların ve listen yalnızca tarayıcında saklanır, başka hiçbir yere gönderilmez.
+
+| Adres | Ne için |
+| --- | --- |
+| store.steampowered.com, api.steampowered.com, steamcommunity.com | İstek listesi ve fiyatlar |
+| partner.steamgames.com | Resmi indirim takvimi |
+| *.steamstatic.com | Oyun görselleri |
+| *.epicgames.com, *.unrealengine.com | Epic ücretsiz oyunlar |
+| cheapshark.com | Epic indirim listesi (fiyatlar USD) |
+
+Diğer izinler: **depolama** (ayarlar), **alarmlar** (zamanlı kontrol), **bildirimler**.
+
+## Sık sorulanlar
+
+<details>
+<summary><b>Bildirim gelmiyor</b></summary>
+
+Windows **Ayarlar → Sistem → Bildirimler** bölümünde tarayıcının bildirimleri açık olmalı. Opera'da ayrıca **Ayarlar → Gizlilik ve güvenlik → Site ayarları → Bildirimler** kapalı olmamalı. Ayarlar sekmesindeki **Test bildirimi** ile deneyebilirsin.
+</details>
+
+<details>
+<summary><b>İstek listem görünmüyor</b></summary>
+
+Aynı tarayıcıda store.steampowered.com'a giriş yap. Ya da Ayarlar'a profil linkini yaz (`steamcommunity.com/id/...` veya `/profiles/...`). Bu durumda istek listenin Steam gizlilik ayarlarında **Herkese açık** olması gerekir.
+</details>
+
+<details>
+<summary><b>Epic fiyatları neden dolar?</b></summary>
+
+Epic indirim listesi CheapShark'tan gelir ve USD verir. Ücretsiz oyunlar doğrudan Epic'ten çekilir.
+</details>
+
+<details>
+<summary><b>"Dosyanıza erişilemedi (ERR_FILE_NOT_FOUND)" hatası</b></summary>
+
+Eklentinin klasörü silinmiş, taşınmış ya da adı değişmiş. Zip'i tekrar kalıcı bir klasöre çıkar ve yeniden yükle.
+</details>
+
+## Notlar
+
+- VOID Deals; Valve, Steam, Epic Games veya CheapShark ile bağlantılı değildir ve bu şirketler tarafından onaylanmamıştır. İlgili adlar sahiplerinin markalarıdır.
+- Fiyatlar ve tarihler kaynak sitelerden alınır. Satın almadan önce mağaza sayfasından kontrol et.
+- Tarayıcı mağazalarında yayınlanmaz. Resmi tek kaynak bu depodur.
+
+## Lisans
+
+VOID Deals **açık kaynak değildir**. Kişisel kullanım için ücretsizdir. Yeniden yayınlamak, değiştirmek, satmak veya başka bir isimle dağıtmak yasaktır.
+
+- [LICENSE](LICENSE): Tescilli yazılım lisansı
+- [EULA.txt](EULA.txt): Son kullanıcı lisans sözleşmesi
+- [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
+
+---
+
+<p align="center">
+  <b>VOID™ Deals</b> · © 2026 Tunahan Asma (Hawking) · Tüm hakları saklıdır<br>
+  <a href="https://hawkingunion.space">hawkingunion.space</a>
+</p>
