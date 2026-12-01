@@ -86,6 +86,8 @@ Eklenti yalnızca aşağıdaki adreslerle konuşur. Ayarların ve listen yalnız
 
 Diğer izinler: **depolama** (ayarlar), **alarmlar** (zamanlı kontrol), **bildirimler**.
 
+Ayrıntılar için [Gizlilik politikası](PRIVACY.md).
+
 ## Sık sorulanlar
 
 <details>
@@ -125,6 +127,7 @@ VOID Deals **açık kaynak değildir**. Kişisel kullanım için ücretsizdir. Y
 - [LICENSE](LICENSE): Tescilli yazılım lisansı
 - [EULA.txt](EULA.txt): Son kullanıcı lisans sözleşmesi
 - [TRADEMARK.md](TRADEMARK.md): VOID™ adı ve logosunun kullanımı
+- [PRIVACY.md](PRIVACY.md): Gizlilik politikası
 
 ---
 
