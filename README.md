@@ -71,7 +71,7 @@ flowchart LR
 - Steam'e aynı tarayıcıda giriş yaptıysan hiçbir şey girmene gerek yok. Giriş yapmadıysan profil linkin yeterli.
 
 ### 📈 Fiyat geçmişi ve 🎯 hedef fiyat
-- Her oyunun yanındaki **grafik** simgesi fiyat geçmişini açar: en düşük, en yüksek ve şu anki fiyat. Kayıt eklentiyi kurduğun andan başlar; fiyat her değiştiğinde yeni nokta eklenir.
+- Her oyunun yanındaki **grafik** simgesi fiyat geçmişini açar: en düşük, en yüksek ve şu anki fiyat. Grafik eklentiyi kurduğun andan itibaren çizilir; ayrıca oyunun **tüm zamanların en düşük fiyatı** (ABD fiyatı, tarihiyle) CheapShark'tan çekilip grafiğin altında gösterilir.
 - **Hedef** simgesiyle istediğin fiyatı yaz. Oyun o fiyata ya da altına inince bildirim gelir; fiyat hedefin üstüne çıkıp yeniden inerse tekrar haber verir.
 - **İndirimde / Tüm liste / Hedefler** düğmeleriyle istek listenin tamamını ya da sadece hedef koyduklarını gör.
 - Epic oyunlarında hedef, oyun Epic indirim listesinde göründüğü sürece çalışır. Her şey yalnızca tarayıcında saklanır.

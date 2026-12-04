@@ -12,7 +12,7 @@ Yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local`) tutulur:
 - Ayarlarınız (bildirim tercihleri, kontrol aralığı, indirim eşiği, ülke);
 - Girdiyseniz Steam profil linkiniz ve buna karşılık gelen Steam ID;
 - İstek listenizdeki indirimli oyunların listesi, fiyatlar, Epic oyunları ve indirim takvimi (önbellek);
-- Fiyat geçmişi (oyun adı, fiyat ve tarih; en fazla 180 gün) ve koyduğunuz hedef fiyatlar;
+- Fiyat geçmişi (oyun adı, fiyat ve tarih; en fazla 180 gün) ve koyduğunuz hedef fiyatlar; bir oyunun panelini açınca sorgulanan "tüm zamanların en düşük fiyatı" önbelleği;
 - Hangi indirimler için bildirim gönderildiği (aynı bildirimi tekrarlamamak için).
 
 Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
@@ -24,7 +24,7 @@ Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 | partner.steamgames.com | Resmi indirim takvimi |
 | *.steamstatic.com | Oyun görselleri |
 | store.epicgames.com, store-site-backend-static.ak.epicgames.com | Epic ücretsiz oyunlar ve TR/ABD fiyatları |
-| cheapshark.com | Epic puan ve karşılaştırma bilgisi |
+| cheapshark.com | Epic puan ve karşılaştırma bilgisi; oyunun tüm zamanların en düşük fiyatı (oyun numarası ya da adı gönderilir, hesap bilgisi gönderilmez) |
 | api.frankfurter.dev, open.er-api.com | Dolar kuru (yalnızca kur sorgulanır, kişisel veri gönderilmez) |
 
 ## Steam oturumu
