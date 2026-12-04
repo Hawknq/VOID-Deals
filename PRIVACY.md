@@ -22,14 +22,15 @@ Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 | store.steampowered.com, api.steampowered.com, steamcommunity.com | İstek listesi ve fiyatlar |
 | partner.steamgames.com | Resmi indirim takvimi |
 | *.steamstatic.com | Oyun görselleri |
-| store.epicgames.com, store-site-backend-static.ak.epicgames.com | Epic ücretsiz oyunlar |
-| cheapshark.com | Epic indirim listesi |
+| store.epicgames.com, store-site-backend-static.ak.epicgames.com | Epic ücretsiz oyunlar ve TR/ABD fiyatları |
+| cheapshark.com | Epic puan ve karşılaştırma bilgisi |
+| api.frankfurter.dev, open.er-api.com | Dolar kuru (yalnızca kur sorgulanır, kişisel veri gönderilmez) |
 
 ## Steam oturumu
 Aynı tarayıcıda Steam'e giriş yaptıysanız, istek listenizi almak için Steam'e yapılan isteklerde tarayıcınız kendi Steam oturumunu kullanır. **Eklenti çerezlerinizi okumaz, kaydetmez ve Steam dışında hiçbir yere göndermez.** Şifrenizi asla istemez.
 
 ## Üçüncü taraflar
-Steam (Valve), Epic Games ve CheapShark, eklentinin yaptığı istekleri kendi gizlilik politikalarına göre işler. VOID Deals bu şirketlerle bağlantılı değildir.
+Steam (Valve), Epic Games, CheapShark, Frankfurter ve Open Exchange Rates, eklentinin yaptığı istekleri kendi gizlilik politikalarına göre işler. VOID Deals bu şirketlerle bağlantılı değildir.
 
 ## Çocuklar
 Eklenti çocuklardan bilerek kişisel veri toplamaz.
