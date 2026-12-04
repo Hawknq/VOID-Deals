@@ -3,6 +3,7 @@
 ## v1.5.0
 - **Fiyat geçmişi grafiği:** her oyunda en düşük, en yüksek ve şu anki fiyat. Kayıt kurulumdan itibaren tutulur; fiyat değişince nokta eklenir, 180 günden eski kayıtlar silinir.
 - **Hedef fiyat alarmı:** istediğin fiyatı yaz, oyun o fiyata ya da altına inince bildirim gelir. Fiyat hedefin üstüne çıkarsa alarm yeniden kurulur.
+- **Eklenti öncesi geçmiş:** panel açılınca oyunun tüm zamanların en düşük fiyatı (ABD fiyatı, tarihiyle) CheapShark'tan çekilir, 7 gün önbellekte tutulur.
 - Popup'ta **İndirimde / Tüm liste / Hedefler** görünümleri.
 - Yeni izin ya da yeni site yok; veriler yalnızca tarayıcının yerel depolamasında.
 
