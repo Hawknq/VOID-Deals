@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.4.2-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.5.0-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Hesap" src="https://img.shields.io/badge/hesap_gerekmez-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -37,9 +37,9 @@
 <img src="images/t-ekran.png" alt="" width="100%">
 
 
-| İndirimde | Epic | Takvim | Ayarlar |
-| :---: | :---: | :---: | :---: |
-| <img src="images/01-indirimler.png" width="200"> | <img src="images/02-epic.png" width="200"> | <img src="images/03-takvim.png" width="200"> | <img src="images/04-ayarlar.png" width="200"> |
+| İndirimde | Fiyat geçmişi | Epic | Takvim | Ayarlar |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="images/01-indirimler.png" width="160"> | <img src="images/05-fiyat-gecmisi.png" width="160"> | <img src="images/02-epic.png" width="160"> | <img src="images/03-takvim.png" width="160"> | <img src="images/04-ayarlar.png" width="160"> |
 
 > Ekran görüntülerindeki oyunlar, fiyatlar ve tarihler örnek veridir; görseller temsilidir.
 
@@ -70,6 +70,12 @@ flowchart LR
 - Arama ve sıralama: en yüksek indirim, en yakın bitiş, isim.
 - Steam'e aynı tarayıcıda giriş yaptıysan hiçbir şey girmene gerek yok. Giriş yapmadıysan profil linkin yeterli.
 
+### 📈 Fiyat geçmişi ve 🎯 hedef fiyat
+- Her oyunun yanındaki **grafik** simgesi fiyat geçmişini açar: en düşük, en yüksek ve şu anki fiyat. Kayıt eklentiyi kurduğun andan başlar; fiyat her değiştiğinde yeni nokta eklenir.
+- **Hedef** simgesiyle istediğin fiyatı yaz. Oyun o fiyata ya da altına inince bildirim gelir; fiyat hedefin üstüne çıkıp yeniden inerse tekrar haber verir.
+- **İndirimde / Tüm liste / Hedefler** düğmeleriyle istek listenin tamamını ya da sadece hedef koyduklarını gör.
+- Epic oyunlarında hedef, oyun Epic indirim listesinde göründüğü sürece çalışır. Her şey yalnızca tarayıcında saklanır.
+
 ### ⏳ Büyük indirim geri sayımı
 - Popup'ın üstünde sıradaki büyük Steam indiriminin adı ve **gün / saat / dakika / saniye** geri sayımı.
 - İndirim başlamışsa bitişe kalan süre ve ne kadarının geçtiğini gösteren ilerleme çubuğu.
@@ -98,6 +104,7 @@ flowchart LR
 
 | Sürüm | Öne çıkan |
 | :---: | --- |
+| **1.5.0** | Fiyat geçmişi grafiği, hedef fiyat alarmı, Tüm liste ve Hedefler görünümü |
 | **1.4.2** | Yeni logo, sade tasarım, ₺ simgesi düzeltmesi |
 | **1.4.1** | TL + dolar fiyatlar, otomatik kur, gerçek Epic TR fiyatları |
 | **1.3.0** | İlk GitHub yayını (eski adı VOID Steam Alarm) |

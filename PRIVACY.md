@@ -12,6 +12,7 @@ Yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local`) tutulur:
 - Ayarlarınız (bildirim tercihleri, kontrol aralığı, indirim eşiği, ülke);
 - Girdiyseniz Steam profil linkiniz ve buna karşılık gelen Steam ID;
 - İstek listenizdeki indirimli oyunların listesi, fiyatlar, Epic oyunları ve indirim takvimi (önbellek);
+- Fiyat geçmişi (oyun adı, fiyat ve tarih; en fazla 180 gün) ve koyduğunuz hedef fiyatlar;
 - Hangi indirimler için bildirim gönderildiği (aynı bildirimi tekrarlamamak için).
 
 Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
