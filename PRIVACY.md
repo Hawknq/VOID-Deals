@@ -1,6 +1,6 @@
 # VOID Deals — Gizlilik Politikası
 
-**Son güncelleme: 1 Aralık 2026**
+**Son güncelleme: 4 Aralık 2026**
 
 VOID Deals, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
