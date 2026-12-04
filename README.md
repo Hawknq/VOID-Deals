@@ -3,6 +3,15 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Hawknq"><b>Profil</b></a> ·
+  <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition">Premium</a> ·
+  <a href="https://github.com/Hawknq/VOID-Quality">Quality</a> ·
+  <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
+  <a href="https://hawkingunion.space">Botlar</a> ·
+  <a href="https://discord.gg/hawkingunion">Discord</a>
+</p>
+
+<p align="center">
   <b>Steam ve Epic indirim takipçisi</b> · Chrome / Brave / Opera eklentisi<br>
   İstek listesi bildirimleri, büyük Steam indirimlerine geri sayım, Epic'in ücretsiz oyunları. Fiyatlar hem TL hem dolar.
 </p>
@@ -28,6 +37,29 @@
 | <img src="images/01-indirimler.png" width="200"> | <img src="images/02-epic.png" width="200"> | <img src="images/03-takvim.png" width="200"> | <img src="images/04-ayarlar.png" width="200"> |
 
 > Ekran görüntülerindeki oyunlar, fiyatlar ve tarihler örnek veridir; görseller temsilidir.
+
+## Neden VOID Deals?
+
+| | |
+| :--- | :--- |
+| 🔔 **İstek listesi bildirimi** | Oyun indirime girince ya da indirimi artınca görselli bildirim. Tek tıkla mağaza sayfası. |
+| ⏳ **Büyük indirim geri sayımı** | Sıradaki Steam indirimine gün, saat, dakika, saniye. Başladıysa bitişe kalan süre. |
+| 💱 **TL + dolar** | Her fiyat iki para biriminde, kur otomatik güncellenir. Neyin gerçek, neyin hesaplanmış (≈) olduğu belli. |
+| 🎁 **Epic ücretsiz oyunlar** | Şimdi ücretsiz, yakında ücretsiz ve Epic indirimleri. Hesap gerekmez. |
+| 📅 **Resmi takvim** | Tarihler Steamworks'ten otomatik çekilir, kendi saat diliminde gösterilir. |
+| 🔒 **Gizlilik** | Hesap yok, takip yok. Ayarların yalnızca tarayıcında kalır. |
+
+## Nasıl çalışır?
+
+```mermaid
+flowchart LR
+    A[Steam istek listesi] --> D{VOID Deals}
+    B[Steam TR ve ABD fiyatları] --> D
+    C[Epic mağazası: TR ve ABD] --> D
+    E[Dolar kuru: 6 saatte bir] --> D
+    D --> F[Popup: TL ve dolar liste]
+    D --> G[Bildirim: indirim ve ücretsiz oyun]
+```
 
 ## Özellikler
 
@@ -60,6 +92,16 @@
 - Her oyunda ₺ üstte, $ altta görünür. Dolar kuru **otomatik** güncellenir (6 saatte bir).
 - Steam Türkiye mağazası dolar cinsinden fiyat verdiği için TL karşılığı kurla hesaplanır ve **≈** ile işaretlenir.
 - Kur alınamazsa son bilinen kur kullanılır; hiç kur yoksa dönüşüm gösterilmez.
+
+## Sürümler
+
+| Sürüm | Öne çıkan |
+| :---: | --- |
+| **1.4.2** | Yeni logo, sade tasarım, ₺ simgesi düzeltmesi |
+| **1.4.1** | TL + dolar fiyatlar, otomatik kur, gerçek Epic TR fiyatları |
+| **1.3.0** | İlk GitHub yayını (eski adı VOID Steam Alarm) |
+
+Ayrıntılar: [CHANGELOG.md](CHANGELOG.md)
 
 ## Kurulum
 
@@ -126,6 +168,12 @@ Eklentinin klasörü silinmiş, taşınmış ya da adı değişmiş. Zip'i tekra
 - VOID Deals; Valve, Steam, Epic Games veya CheapShark ile bağlantılı değildir ve bu şirketler tarafından onaylanmamıştır. İlgili adlar sahiplerinin markalarıdır.
 - Fiyatlar ve tarihler kaynak sitelerden alınır. Satın almadan önce mağaza sayfasından kontrol et.
 - Tarayıcı mağazalarında yayınlanmaz. Resmi tek kaynak bu depodur.
+
+---
+
+<p align="center">
+  <sub><b>VOID™</b> · © 2026 Tunahan Asma (Hawking) · Tüm hakları saklıdır</sub>
+</p>
 
 ## Lisans
 
