@@ -4,12 +4,12 @@
 
 <p align="center">
   <b>Steam ve Epic indirim takipçisi</b> · Chrome / Brave / Opera eklentisi<br>
-  İstek listesi bildirimleri, büyük Steam indirimlerine geri sayım, Epic'in ücretsiz oyunları.
+  İstek listesi bildirimleri, büyük Steam indirimlerine geri sayım, Epic'in ücretsiz oyunları. Fiyatlar hem TL hem dolar.
 </p>
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.3.0-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.4.2-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Hesap" src="https://img.shields.io/badge/hesap_gerekmez-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -33,7 +33,7 @@
 
 ### 🔔 Steam istek listesi
 - İstek listendeki bir oyun **indirime girince** ya da **indirimi artınca** görselli bildirim gelir. Tıklayınca mağaza sayfası açılır.
-- İndirimdeki oyunlar tek listede: eski/yeni fiyat, indirim oranı ve **bitişe kalan süre**. Bitmesine 24 saatten az kalanlar kırmızı görünür.
+- İndirimdeki oyunlar tek listede: **TL ve dolar** eski/yeni fiyat, indirim oranı ve **bitişe kalan süre**. Bitmesine 24 saatten az kalanlar kırmızı görünür.
 - Arama ve sıralama: en yüksek indirim, en yakın bitiş, isim.
 - Steam'e aynı tarayıcıda giriş yaptıysan hiçbir şey girmene gerek yok. Giriş yapmadıysan profil linkin yeterli.
 
@@ -53,7 +53,13 @@
 - **Yakında:** Sıradaki ücretsiz oyun ve ne zaman başlayacağı.
 - **Epic indirimleri:** Oran filtresi, arama ve sıralama ile indirim listesi.
 - Bildirim: yeni ücretsiz oyun ve seçtiğin oranın (varsayılan %75) üstündeki **yeni** indirimler. İlk kurulumda mevcut indirimler için bildirim gelmez.
+- Epic fiyatları Epic'in TR ve ABD mağazasından gelir (TL ve dolar).
 - Hesap ya da istek listesi gerekmez.
+
+### 💱 TL ve dolar
+- Her oyunda ₺ üstte, $ altta görünür. Dolar kuru **otomatik** güncellenir (6 saatte bir).
+- Steam Türkiye mağazası dolar cinsinden fiyat verdiği için TL karşılığı kurla hesaplanır ve **≈** ile işaretlenir.
+- Kur alınamazsa son bilinen kur kullanılır; hiç kur yoksa dönüşüm gösterilmez.
 
 ## Kurulum
 
@@ -81,8 +87,9 @@ Eklenti yalnızca aşağıdaki adreslerle konuşur. Ayarların ve listen yalnız
 | store.steampowered.com, api.steampowered.com, steamcommunity.com | İstek listesi ve fiyatlar |
 | partner.steamgames.com | Resmi indirim takvimi |
 | *.steamstatic.com | Oyun görselleri |
-| *.epicgames.com, *.unrealengine.com | Epic ücretsiz oyunlar |
-| cheapshark.com | Epic indirim listesi (fiyatlar USD) |
+| *.epicgames.com, *.unrealengine.com | Epic ücretsiz oyunlar ve TR/ABD fiyatları |
+| cheapshark.com | Epic puan ve karşılaştırma bilgisi |
+| api.frankfurter.dev, open.er-api.com | Dolar kuru |
 
 Diğer izinler: **depolama** (ayarlar), **alarmlar** (zamanlı kontrol), **bildirimler**.
 
@@ -103,9 +110,9 @@ Aynı tarayıcıda store.steampowered.com'a giriş yap. Ya da Ayarlar'a profil l
 </details>
 
 <details>
-<summary><b>Epic fiyatları neden dolar?</b></summary>
+<summary><b>Neden bazı TL fiyatların başında ≈ var?</b></summary>
 
-Epic indirim listesi CheapShark'tan gelir ve USD verir. Ücretsiz oyunlar doğrudan Epic'ten çekilir.
+O fiyat kurla hesaplanmıştır, mağazadan gelen gerçek TL fiyatı değildir. Steam'de TR mağazası dolar verdiği için TL satırı hep ≈'dir. Epic'te gerçek TR fiyatı alınabiliyorsa ≈ görünmez.
 </details>
 
 <details>
