@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/banner.png" alt="VOID Deals" width="100%">
+  <img src="images/hero.png" alt="VOID Deals" width="100%">
 </p>
 
 <p align="center">
@@ -25,12 +25,17 @@
 </p>
 
 <p align="center">
-  <a href="VOID-Deals.zip"><b>⬇ Eklentiyi indir (VOID-Deals.zip)</b></a>
+  <a href="VOID-Deals.zip"><img src="images/cta.png" alt="VOID Deals’i indir" width="420"></a>
+</p>
+
+<p align="center">
+  <img src="images/divider.svg" alt="" width="100%">
 </p>
 
 ---
 
-## Ekran görüntüleri
+<img src="images/t-ekran.png" alt="" width="100%">
+
 
 | İndirimde | Epic | Takvim | Ayarlar |
 | :---: | :---: | :---: | :---: |
@@ -38,16 +43,11 @@
 
 > Ekran görüntülerindeki oyunlar, fiyatlar ve tarihler örnek veridir; görseller temsilidir.
 
-## Neden VOID Deals?
+<img src="images/t-ozellik.png" alt="" width="100%">
 
-| | |
-| :--- | :--- |
-| 🔔 **İstek listesi bildirimi** | Oyun indirime girince ya da indirimi artınca görselli bildirim. Tek tıkla mağaza sayfası. |
-| ⏳ **Büyük indirim geri sayımı** | Sıradaki Steam indirimine gün, saat, dakika, saniye. Başladıysa bitişe kalan süre. |
-| 💱 **TL + dolar** | Her fiyat iki para biriminde, kur otomatik güncellenir. Neyin gerçek, neyin hesaplanmış (≈) olduğu belli. |
-| 🎁 **Epic ücretsiz oyunlar** | Şimdi ücretsiz, yakında ücretsiz ve Epic indirimleri. Hesap gerekmez. |
-| 📅 **Resmi takvim** | Tarihler Steamworks'ten otomatik çekilir, kendi saat diliminde gösterilir. |
-| 🔒 **Gizlilik** | Hesap yok, takip yok. Ayarların yalnızca tarayıcında kalır. |
+<p align="center">
+  <img src="images/cards.png" alt="Özellikler" width="100%">
+</p>
 
 ## Nasıl çalışır?
 
@@ -61,7 +61,8 @@ flowchart LR
     D --> G[Bildirim: indirim ve ücretsiz oyun]
 ```
 
-## Özellikler
+<img src="images/t-detay.png" alt="" width="100%">
+
 
 ### 🔔 Steam istek listesi
 - İstek listendeki bir oyun **indirime girince** ya da **indirimi artınca** görselli bildirim gelir. Tıklayınca mağaza sayfası açılır.
@@ -103,7 +104,8 @@ flowchart LR
 
 Ayrıntılar: [CHANGELOG.md](CHANGELOG.md)
 
-## Kurulum
+<img src="images/t-kurulum.png" alt="" width="100%">
+
 
 > ⚠️ Eklenti, seçtiğin klasörden çalışır. Klasörü silersen, taşırsan ya da adını değiştirirsen eklenti çalışmaz. **İndirilenler** yerine kalıcı bir yer seç (ör. `Belgeler\VOID-Deals`).
 
@@ -137,7 +139,8 @@ Diğer izinler: **depolama** (ayarlar), **alarmlar** (zamanlı kontrol), **bildi
 
 Ayrıntılar için [Gizlilik politikası](PRIVACY.md).
 
-## Sık sorulanlar
+<img src="images/t-sss.png" alt="" width="100%">
+
 
 <details>
 <summary><b>Bildirim gelmiyor</b></summary>
