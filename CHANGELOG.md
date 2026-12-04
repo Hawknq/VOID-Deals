@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v1.5.1
+- **Brave, Chrome ve Opera uyumu:** manifest'e en düşük Chromium sürümü eklendi (102); kurulum adımları üç tarayıcı için yazıldı. Kod ve izinler değişmedi.
+
 ## v1.5.0
 - **Fiyat geçmişi grafiği:** her oyunda en düşük, en yüksek ve şu anki fiyat. Kayıt kurulumdan itibaren tutulur; fiyat değişince nokta eklenir, 180 günden eski kayıtlar silinir.
 - **Hedef fiyat alarmı:** istediğin fiyatı yaz, oyun o fiyata ya da altına inince bildirim gelir. Fiyat hedefin üstüne çıkarsa alarm yeniden kurulur.
