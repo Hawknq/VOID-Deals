@@ -18,7 +18,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.5.1-f33b46?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.8.0-f33b46?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Hesap" src="https://img.shields.io/badge/hesap_gerekmez-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-f33b46?style=for-the-badge">
@@ -92,6 +92,7 @@ flowchart LR
 - **Yakında:** Sıradaki ücretsiz oyun ve ne zaman başlayacağı.
 - **Epic indirimleri:** Oran filtresi, arama ve sıralama ile indirim listesi.
 - Bildirim: yeni ücretsiz oyun ve seçtiğin oranın (varsayılan %75) üstündeki **yeni** indirimler. İlk kurulumda mevcut indirimler için bildirim gelmez.
+- İndirim bildirimleri varsayılan olarak istek listenden bağımsızdır: Epic'teki her yeni büyük indirim bildirilir. **Sadece takip ettiklerim için** seçeneğini açarsan yalnızca hedef fiyat koyduğun ve Steam istek listende adı geçen oyunlar bildirilir.
 - Epic fiyatları Epic'in TR ve ABD mağazasından gelir (TL ve dolar).
 - Hesap ya da istek listesi gerekmez.
 
@@ -104,6 +105,14 @@ flowchart LR
 
 | Sürüm | Öne çıkan |
 | :---: | --- |
+| **1.8.0** | Tarihi dip bildirimi, bekle ya da al ipucu, DLC/paket kontrolü, haftalık özet, Steam–Epic karşılaştırma, mini fiyat grafiği, yüzde renkleri, animasyonlar, çizimli boş ekranlar |
+| **1.7.0** | Toplam tasarruf özeti, hedefe ne kadar kaldı, bitmek üzere bildirimi, oyunu yoksay, sepet toplamı, takvime ekle (.ics), inceleme yüzdesi |
+| **1.6.1** | Araç çubuğu düzeltildi (CSV/YENİLE yan yana, durum metni iki satır), fiyata göre sıralama |
+| **1.6.0** | Sessiz saatler (bildirimler birikir, sonra topluca gelir) ve istek listesini CSV olarak indirme |
+| **1.5.4** | Hata taraması: küçük sağlamlık düzeltmeleri |
+| **1.5.3** | Aynı oyunların tekrar tekrar bildirilmesi düzeltildi |
+| **1.5.2** | Epic bildirimleri için "Sadece takip ettiklerim" seçeneği |
+| **1.5.1** | Brave, Chrome ve Opera uyumu (en düşük Chromium 102) |
 | **1.5.0** | Fiyat geçmişi grafiği, hedef fiyat alarmı, Tüm liste ve Hedefler görünümü |
 | **1.4.2** | Yeni logo, sade tasarım, ₺ simgesi düzeltmesi |
 | **1.4.1** | TL + dolar fiyatlar, otomatik kur, gerçek Epic TR fiyatları |
@@ -153,6 +162,12 @@ Ayrıntılar için [Gizlilik politikası](PRIVACY.md).
 <summary><b>Bildirim gelmiyor</b></summary>
 
 Windows **Ayarlar → Sistem → Bildirimler** bölümünde tarayıcının bildirimleri açık olmalı. Opera'da ayrıca **Ayarlar → Gizlilik ve güvenlik → Site ayarları → Bildirimler** kapalı olmamalı. Ayarlar sekmesindeki **Test bildirimi** ile deneyebilirsin.
+</details>
+
+<details>
+<summary><b>Epic bildirimleri neye göre geliyor?</b></summary>
+
+Epic'in kendi istek listesi okunmaz. Saatte bir Epic indirim listesi kontrol edilir ve seçtiğin oranın (varsayılan %75) üstüne çıkan **yeni** indirimler bildirilir; birden fazlaysa tek bir toplu bildirim gelir. Bunu daraltmak için Ayarlar → EPIC GAMES altında oranı %90+ yapabilir ya da **Sadece takip ettiklerim için** seçeneğini açabilirsin. Kapatmak için **Yeni Epic indirimlerini bildir** anahtarını kapat.
 </details>
 
 <details>
