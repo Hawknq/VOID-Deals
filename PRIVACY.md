@@ -1,6 +1,6 @@
 # VOID Deals — Gizlilik Politikası
 
-**Son güncelleme: 4 Aralık 2026**
+**Son güncelleme: 19 Aralık 2026**
 
 VOID Deals, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
@@ -13,6 +13,7 @@ Yalnızca tarayıcınızın yerel deposunda (`chrome.storage.local`) tutulur:
 - Girdiyseniz Steam profil linkiniz ve buna karşılık gelen Steam ID;
 - İstek listenizdeki indirimli oyunların listesi, fiyatlar, Epic oyunları ve indirim takvimi (önbellek);
 - Fiyat geçmişi (oyun adı, fiyat ve tarih; en fazla 180 gün) ve koyduğunuz hedef fiyatlar; bir oyunun panelini açınca sorgulanan "tüm zamanların en düşük fiyatı" önbelleği;
+- İstek listenizdeki oyunların DLC ve paket indirim bilgisi (7 gün önbellek), tarihi dip ve haftalık özet için tutulan sayaçlar;
 - Hangi indirimler için bildirim gönderildiği (aynı bildirimi tekrarlamamak için).
 
 Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.

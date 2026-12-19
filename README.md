@@ -7,6 +7,7 @@
   <a href="https://github.com/Hawknq/VOID-Premium---Hawking-Limited-Edition">Premium</a> ·
   <a href="https://github.com/Hawknq/VOID-Quality">Quality</a> ·
   <a href="https://github.com/Hawknq/VOID-Deals">Deals</a> ·
+  <a href="https://github.com/Hawknq/void-capture">Capture</a> ·
   <a href="https://hawkingunion.space">Botlar</a> ·
   <a href="https://discord.gg/hawkingunion">Discord</a>
 </p>
@@ -75,6 +76,17 @@ flowchart LR
 - **Hedef** simgesiyle istediğin fiyatı yaz. Oyun o fiyata ya da altına inince bildirim gelir; fiyat hedefin üstüne çıkıp yeniden inerse tekrar haber verir.
 - **İndirimde / Tüm liste / Hedefler** düğmeleriyle istek listenin tamamını ya da sadece hedef koyduklarını gör.
 - Epic oyunlarında hedef, oyun Epic indirim listesinde göründüğü sürece çalışır. Her şey yalnızca tarayıcında saklanır.
+
+### 🏆 Akıllı fiyat araçları
+- **Tarihi dip:** Oyun bilinen en düşük fiyata (CheapShark, ABD fiyatı) inince ayrı bildirim gelir ve kartta **TARİHİ DİP** rozeti görünür. Aynı dip tekrar bildirilmez.
+- **Mini grafik ve renkler:** Fiyat geçmişi olan her kartta küçük bir grafik, indirim oranına göre dört renk (%20 altı, %20+, %50+, %75+).
+- **Bekle ya da al ipucu:** Fiyat geçmişi panelinde, eklentinin kaydettiği indirim oranlarına göre "iyi fırsat" ya da "daha iyisi görülmüş" notu. En az 2 kayıtlı indirim gerekir; kayıt azsa bunu söyler. Tahmin değildir.
+- **DLC ve paket:** İstek listendeki oyunların DLC (%50+) ve paket (%30+) indirimleri bildirilir; kartta **DLC %N / PAKET %N** etiketi, panelde ayrıntı.
+- **Steam ve Epic karşılaştırması:** Aynı oyun iki mağazada da indirimdeyse "Epic'te daha ucuz" ya da "✓ en ucuz" etiketi.
+- **Haftalık özet:** İstersen Pazar akşamı (18:00) indirim sayısı, hedefe inenler ve yakında bitenler tek bildirimde. Varsayılan kapalı.
+- **Toplam tasarruf, sepet toplamı, oyunu yoksay, takvime ekle (.ics), bitmek üzere bildirimi ve inceleme yüzdesi** (1.7).
+- Animasyonlar ("hareketi azalt" açıksa kapanır) ve çizimli boş ekranlar.
+- Bilmen gerekenler: DLC/paket verisi Steam mağaza bilgisinden gelir, oyun başına 7 gün önbellekte tutulur. Tarihi dip ABD fiyatına göre belirlenir.
 
 ### ⏳ Büyük indirim geri sayımı
 - Popup'ın üstünde sıradaki büyük Steam indiriminin adı ve **gün / saat / dakika / saniye** geri sayımı.

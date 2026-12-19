@@ -11,6 +11,7 @@
 - **Kart animasyonları:** Liste yumuşakça girer, yoksayılan kart kayarak çıkar, sepete eklemede düğme atar, hedefe inen kart parlar. "Hareketi azalt" açıksa kapanır.
 - **Çizimli boş ekranlar:** Sonuç yok, hedef yok, ücretsiz oyun yok ve bağlantı hatası için ayrı ikonlu ekranlar.
 - Epic ücretsiz oyun bölümü ve tüm zamanların en düşüğü gösterimi zaten vardı; bu sürümde yalnızca boş ekranı güzelleşti.
+- Uzun hedef bilgisi ("hedefe ₺X kaldı") artık kesilmiyor, alt satıra iniyor.
 
 ## v1.7.0
 - **Toplam tasarruf özeti:** İndirimler sekmesinin üstünde, listedeki oyunların indirimsiz toplamı, şimdiki toplamı ve kazancın (para birimine göre ayrı) özeti.
