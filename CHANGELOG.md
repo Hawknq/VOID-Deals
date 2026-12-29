@@ -1,5 +1,13 @@
 # Sürüm notları
 
+## v1.9.0
+- 💾 Ayar ve hedef fiyat yedeği / geri yükleme
+- 🛒 Fiyat panelinde GOG, Humble, Fanatical fiyatları
+- 🏷️ Steam mağaza sayfasında tarihi dip etiketi
+- 💬 İndirimleri Discord kanalına gönderme
+- ☰ Sıkışık liste görünümü
+- 🟣 Mor tema, İngilizce, yeni sürüm bildirimi
+
 ## v1.8.0
 - **🏆 Tarihi dip fiyat:** Bir oyun bilinen en düşük (CheapShark, ABD fiyatı) seviyesine inince ayrı bildirim ve kartta "TARİHİ DİP" rozeti. Aynı dip tekrar bildirilmez, o oyun için ayrıca "yeni indirim" bildirimi gitmez. Ayarlardan kapatılabilir.
 - **Bekle ya da al ipucu:** Fiyat geçmişi panelinde, eklentinin kaydettiği indirim yüzdelerine göre "iyi fırsat" ya da "daha iyisi görülmüş" notu. En az 2 kayıtlı indirim gerekir; tahmin değildir, dürüstçe yetersiz kayıt der.

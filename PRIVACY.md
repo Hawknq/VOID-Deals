@@ -1,6 +1,6 @@
 # VOID Deals — Gizlilik Politikası
 
-**Son güncelleme: 19 Aralık 2026**
+**Son güncelleme: 29 Aralık 2026**
 
 VOID Deals, Tunahan Asma (Hawking) tarafından geliştirilen bir tarayıcı eklentisidir.
 
@@ -30,6 +30,11 @@ Eklentiyi kaldırdığınızda bu veriler tarayıcı tarafından silinir.
 
 ## Steam oturumu
 Aynı tarayıcıda Steam'e giriş yaptıysanız, istek listenizi almak için Steam'e yapılan isteklerde tarayıcınız kendi Steam oturumunu kullanır. **Eklenti çerezlerinizi okumaz, kaydetmez ve Steam dışında hiçbir yere göndermez.** Şifrenizi asla istemez.
+
+## Sürümle gelen ağ istekleri
+- **Yeni sürüm kontrolü:** 12 saatte bir bu deponun `version.json` dosyası GitHub'dan (raw.githubusercontent.com) okunur. Veri gönderilmez; Hakkında penceresinden kapatılabilir.
+- **Discord'a gönderme (isteğe bağlı):** yalnızca sen bir webhook adresi kaydedersen, indirim bildirimleri o kanala gönderilir. Adres yalnızca bu tarayıcıda durur ve yedeğe yazılmaz.
+- **Steam mağaza sayfası etiketi ve diğer mağazalar:** oyun numarası ya da adı CheapShark'a sorulur; hesap bilgisi gönderilmez.
 
 ## Üçüncü taraflar
 Steam (Valve), Epic Games, CheapShark, Frankfurter ve Open Exchange Rates, eklentinin yaptığı istekleri kendi gizlilik politikalarına göre işler. VOID Deals bu şirketlerle bağlantılı değildir.

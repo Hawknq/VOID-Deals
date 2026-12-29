@@ -19,7 +19,7 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.8.0-8b5cf6?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.9.0-8b5cf6?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Hesap" src="https://img.shields.io/badge/hesap_gerekmez-0b0f16?style=for-the-badge">
   <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-8b5cf6?style=for-the-badge">
@@ -34,6 +34,15 @@
 </p>
 
 ---
+
+## 🆕 1.9.0 ile gelenler
+
+- 💾 Ayar ve hedef fiyat yedeği / geri yükleme
+- 🛒 Fiyat panelinde GOG, Humble, Fanatical fiyatları
+- 🏷️ Steam mağaza sayfasında tarihi dip etiketi
+- 💬 İndirimleri Discord kanalına gönderme
+- ☰ Sıkışık liste görünümü
+- 🟣 Mor tema, İngilizce, yeni sürüm bildirimi
 
 <img src="images/t-ekran.png" alt="" width="100%">
 
