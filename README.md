@@ -126,6 +126,7 @@ flowchart LR
 
 | Sürüm | Öne çıkan |
 | :---: | --- |
+| **1.9.0** | GOG / Humble / Fanatical fiyatları, Steam sayfasında en düşük fiyat etiketi, Discord kanalına bildirim, yedek al / geri yükle, sıkışık görünüm, İngilizce, mor tema |
 | **1.8.0** | Tarihi dip bildirimi, bekle ya da al ipucu, DLC/paket kontrolü, haftalık özet, Steam–Epic karşılaştırma, mini fiyat grafiği, yüzde renkleri, animasyonlar, çizimli boş ekranlar |
 | **1.7.0** | Toplam tasarruf özeti, hedefe ne kadar kaldı, bitmek üzere bildirimi, oyunu yoksay, sepet toplamı, takvime ekle (.ics), inceleme yüzdesi |
 | **1.6.1** | Araç çubuğu düzeltildi (CSV/YENİLE yan yana, durum metni iki satır), fiyata göre sıralama |
