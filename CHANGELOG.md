@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v1.9.2
+- 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
+
 ## v1.9.1
 - 🎨 Yeni logo (düşen fiyat); siyah, sarı ve mor tema
 - 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
