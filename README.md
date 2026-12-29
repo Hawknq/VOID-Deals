@@ -19,10 +19,10 @@
 
 <p align="center">
   <img alt="Tarayıcı" src="https://img.shields.io/badge/Chrome_·_Brave_·_Opera-0b0f16?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.9.0-8b5cf6?style=for-the-badge">
+  <img alt="Sürüm" src="https://img.shields.io/badge/sürüm-1.9.1-ffc22e?style=for-the-badge">
   <img alt="Manifest" src="https://img.shields.io/badge/Manifest-V3-0b0f16?style=for-the-badge">
   <img alt="Hesap" src="https://img.shields.io/badge/hesap_gerekmez-0b0f16?style=for-the-badge">
-  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-8b5cf6?style=for-the-badge">
+  <img alt="Lisans" src="https://img.shields.io/badge/lisans-tüm_hakları_saklıdır-ffc22e?style=for-the-badge">
 </p>
 
 <p align="center">
@@ -35,14 +35,11 @@
 
 ---
 
-## 🆕 1.9.0 ile gelenler
+## 🆕 1.9.1 ile gelenler
 
-- 💾 Ayar ve hedef fiyat yedeği / geri yükleme
-- 🛒 Fiyat panelinde GOG, Humble, Fanatical fiyatları
-- 🏷️ Steam mağaza sayfasında tarihi dip etiketi
-- 💬 İndirimleri Discord kanalına gönderme
-- ☰ Sıkışık liste görünümü
-- 🟣 Mor tema, İngilizce, yeni sürüm bildirimi
+- 🎨 Yeni logo (düşen fiyat); siyah, sarı ve mor tema
+- 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
+
 
 <img src="images/t-ekran.png" alt="" width="100%">
 
@@ -126,6 +123,7 @@ flowchart LR
 
 | Sürüm | Öne çıkan |
 | :---: | --- |
+| **1.9.1** | Görünüm penceresi (renk, yazı ve logo stili), yeni logo; siyah, sarı ve mor tema |
 | **1.9.0** | GOG / Humble / Fanatical fiyatları, Steam sayfasında en düşük fiyat etiketi, Discord kanalına bildirim, yedek al / geri yükle, sıkışık görünüm, İngilizce, mor tema |
 | **1.8.0** | Tarihi dip bildirimi, bekle ya da al ipucu, DLC/paket kontrolü, haftalık özet, Steam–Epic karşılaştırma, mini fiyat grafiği, yüzde renkleri, animasyonlar, çizimli boş ekranlar |
 | **1.7.0** | Toplam tasarruf özeti, hedefe ne kadar kaldı, bitmek üzere bildirimi, oyunu yoksay, sepet toplamı, takvime ekle (.ics), inceleme yüzdesi |

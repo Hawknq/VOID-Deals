@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## v1.9.1
+- 🎨 Yeni logo (düşen fiyat); siyah, sarı ve mor tema
+- 🎨 Görünüm penceresi: renk, yazı stili ve logo stili seçimi
+
 ## v1.9.0
 - 💾 Ayar ve hedef fiyat yedeği / geri yükleme
 - 🛒 Fiyat panelinde GOG, Humble, Fanatical fiyatları
