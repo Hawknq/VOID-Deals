@@ -42,10 +42,11 @@
 
 <img src="images/t-ekran.png" alt="" width="100%">
 
+<p align="center"><img src="images/p-indirim.png" alt="İndirimdekiler ve fiyat geçmişi" width="100%"></p>
 
-| İndirimde | Fiyat geçmişi | Epic | Takvim | Ayarlar |
-| :---: | :---: | :---: | :---: | :---: |
-| <img src="images/01-indirimler.png" width="160"> | <img src="images/05-fiyat-gecmisi.png" width="160"> | <img src="images/02-epic.png" width="160"> | <img src="images/03-takvim.png" width="160"> | <img src="images/04-ayarlar.png" width="160"> |
+<p align="center"><img src="images/p-epic.png" alt="Epic ve takvim" width="100%"></p>
+
+<p align="center"><img src="images/p-ayarlar.png" alt="Ayarlar" width="100%"></p>
 
 > Ekran görüntülerindeki oyunlar, fiyatlar ve tarihler örnek veridir; görseller temsilidir.
 
