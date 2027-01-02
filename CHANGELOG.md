@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## v1.9.3
+- 🗓️ Valve'ın iptal ettiği Şubat 2027 Next Fest takvimde gösterilmiyor
+
 ## v1.9.2
 - 🎨 Seçtiğin renk artık sekme, bildirim ve rozet simgelerine de uygulanır
 
